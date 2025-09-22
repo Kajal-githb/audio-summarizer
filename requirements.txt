@@ -1,0 +1,11 @@
+streamlit>=1.26.0
+streamlit-audiorecorder>=0.0.6
+torch>=1.12.0
+whisper @ git+https://github.com/openai/whisper.git
+transformers>=4.30.0
+sentencepiece
+pydub
+soundfile
+numpy
+openai>=0.28.0
+python-dotenv

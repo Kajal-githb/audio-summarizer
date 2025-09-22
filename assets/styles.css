@@ -1,0 +1,7 @@
+/* assets/styles.css */
+.reportview-container .main {
+    padding: 1rem 1rem;
+}
+.stApp .css-1d391kg {  /* minor spacing tweak; Streamlit classes change over versions */
+    padding-top: 0.5rem;
+}
